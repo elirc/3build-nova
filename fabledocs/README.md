@@ -1,4 +1,4 @@
-# fabledocs
+﻿# fabledocs
 
 Engineering documentation for **nova-bpt** — a demo app that wires three AWS AI
 services (Polly, Transcribe, Bedrock) to a browser front end.
@@ -35,7 +35,7 @@ that replaced it.** That makes before/after comparison a first-class exercise.
    retry, token accounting) and which story number delivered each.
 3. **Run the tests, then break one.** `cd app && npm test` (plain
    `node --test`, no framework). Flip a boundary in `app/lib/` pricing or
-   audio-utils and watch the failure name the case.
+   validate and watch the failure name the case.
    **Check**: you can explain why these are unit-testable without AWS
    credentials — and what that says about where the AWS calls live.
 4. **Re-derive a story.** Pick one from the 21–35 wave, read only its
